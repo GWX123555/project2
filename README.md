@@ -1,3 +1,4 @@
+markdown
 # Project 5: Data Visualization and Classification (Iris Dataset)
 
 ## Project Overview
@@ -10,6 +11,7 @@ The project covers four main visualization tasks:
 4. **Combined View (Extension):** Overlaying the decision plane and probability probes on the same 3D axes.
 
 ## Repository Structure
+
 ```text
 ├── data/                       # Folder containing the Iris dataset
 ├── outputs/                    # Folder where generated plots are saved
@@ -19,27 +21,33 @@ The project covers four main visualization tasks:
 ├── task4_extension.py          # Implementation of the combined 3D view (Task 4)
 ├── requirements.txt            # Required Python packages
 └── README.md                   # Project documentation (this file)
+
 ```
 Prerequisites & Installation
 To reproduce the results, you need to have Python 3 installed.
 
 Clone this repository to your local machine:
 
-bash
+```bash
 git clone https://github.com/GWX123555/project2.git
 cd project2
+```
 (Optional but recommended) Create a virtual environment:
 
-bash
+```bash
 python -m venv venv
-source venv/bin/activate  # On Windows use: venv\Scripts\activate
+# On Windows use: venv\Scripts\activate
+# On Mac/Linux use: source venv/bin/activate
+```
 Install the required packages:
 
-bash
+```bash
 pip install -r requirements.txt
+```
 How to Run
 Ensure that you are in the root directory of the project. Run the main script:
 
-bash
+```bash
 python main.py
+```
 Upon successful execution, all generated images (including the 2D regions and 3D combined views) will be automatically saved in the outputs/ directory.
