@@ -19,6 +19,7 @@ The project covers four main visualization tasks:
 ├── task4_extension.py          # Implementation of the combined 3D view (Task 4)
 ├── requirements.txt            # Required Python packages
 └── README.md                   # Project documentation (this file)
+```
 Prerequisites & Installation
 To reproduce the results, you need to have Python 3 installed.
 
